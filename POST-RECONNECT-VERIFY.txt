@@ -1,0 +1,3 @@
+POST_RECONNECT: 2026-11-22 03:05 UTC
+This file was added *after* the GitHub re-connect.
+If you see this, the webhook is working!
