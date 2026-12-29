@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games Menu - MisterEh.ca</title>
+  <style>
+    body { 
+      background: #1a1a2e; /* Dark blue/purple background for "hidden" feel */
+      font-family: 'Courier New', Courier, monospace; /* Retro terminal vibe */
+      color: #00ff00; /* Green terminal text */
+      text-align: center; 
+      padding: 0;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .container {
+      border: 2px solid #00ff00;
+      padding: 40px;
+      border-radius: 10px;
+      background: rgba(0, 0, 0, 0.7);
+      box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+      max-width: 600px;
+    }
+    h1 { 
+      font-size: 2.5em; 
+      margin: 20px 0;
+      text-shadow: 0 0 10px #00ff00;
+    }
+    p { 
+      font-size: 1.2em; 
+      color: #cccccc;
+      margin: 20px 0;
+      line-height: 1.6;
+    }
+    .status {
+      margin-top: 30px;
+      font-size: 0.9em;
+      color: #666;
+      border-top: 1px solid #333;
+      padding-top: 20px;
+    }
+    .blink {
+      animation: blinker 1.5s linear infinite;
+    }
+    @keyframes blinker {
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 GAMES HUB 🎮</h1>
+    <p><strong>ACCESS DETECTED:</strong> You found the hidden menu!</p>
+    <p>This area is still under construction, but <span class="blink">BIG THINGS ARE COMING</span>.</p>
+    <p>Classroom games and educational tools are being built right now.<br>Stay tuned!</p>
+    <div class="status">
+      Status: <span style="color:#ffcc00">DEVELOPMENT</span> | 
+      Access: <span style="color:#00ff00">DIRECT URL ONLY</span>
+    </div>
+  </div>
+</body>
+</html>
